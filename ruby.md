@@ -1,8 +1,12 @@
-# Ruby Digest - 2026-11-28
+# Ruby Digest - 2026-11-29
 
-- [This Week in Rails](https://world.hey.com/this.week.in.rails)
-  - [credentials:keys, bulk Action Text, and more!](https://world.hey.com/this.week.in.rails/credentials-keys-bulk-action-text-and-more-c4934392)
 - [Recent Commits to rails:main](https://github.com/rails/rails/commits/main)
+  - [Merge pull request #60053 from 55728/fix-active-storage-guide-open-ex…](https://github.com/rails/rails/commit/3327db0f47e6295d30ac1b5cdb64e9c863a261f2)
+  - [Fix the `open` example in the Active Storage guide [ci skip]](https://github.com/rails/rails/commit/e045111aea23baa869a0a87a6ce5268435e74f90)
+  - [Merge pull request #60048 from yahonda/fix-flaky-find-composite-prima…](https://github.com/rails/rails/commit/00a60c845994a5c7350abfb1425a8a7ea2650fb8)
+  - [Fix flaky test_find_with_a_multiple_sets_of_composite_primary_key_wra…](https://github.com/rails/rails/commit/012fceba5c18d5e9e16cc7137f2f9200ecef8067)
+  - [Merge pull request #60045 from kamipo/key-value-order-in-docs](https://github.com/rails/rails/commit/c5aa9044b576da88853dc4a7173e6429d9069cd4)
+  - [Use key-value order and group in the remaining API docs and guides](https://github.com/rails/rails/commit/0053986e32553e8840f6f18600ba3f4bfadc2e79)
   - [Merge pull request #60024 from thomasklemm/thomasklemm/association-lo…](https://github.com/rails/rails/commit/aeae2c01f010eacac0d9f4468293b398cec7de54)
   - [Merge pull request #60032 from 55728/fix-http-cache-forever-last-modi…](https://github.com/rails/rails/commit/32d285ed43ebc87b54f1174c01cf940d201f7e9e)
   - [Merge pull request #60031 from 55728/fix-remove-exclusion-constraint-…](https://github.com/rails/rails/commit/5bb3d3797e3d078dfec1d570873e04d6e40809fa)
@@ -17,9 +21,3 @@
   - [Use a class name in the `wrapper_exceptions` example in the configuri…](https://github.com/rails/rails/commit/bc65a3f771c668de6f1256119dae415c7af18ed9)
   - [Merge pull request #60041 from 55728/fix-rack-sendfile-in-default-mid…](https://github.com/rails/rails/commit/b5c6f8d07f66c2bba56d300057b9497bf55f0877)
   - [Fix `remove_column` ignoring `algorithm:` and `lock:` on MySQL](https://github.com/rails/rails/commit/f74031ac9f406fd45a7b0f9c8c4e63863cbead38)
-  - [Fix `bin/rails credentials:keys` showing a backtrace for an invalid k…](https://github.com/rails/rails/commit/389ef540105ba21ecc5fd92a661e03d6d22a560a)
-  - [Remove `Rack::Sendfile` from the default middleware stacks in the gui…](https://github.com/rails/rails/commit/e24fd7854e77e7c3c16e2ffe04ab1415a53b91c7)
-  - [Fix the nested layout example in the Action View Overview guide [ci s…](https://github.com/rails/rails/commit/0d26c9d6566e6dfb5cea9b23b4dbad5754f57ea2)
-  - [Merge pull request #60037 from amatsuda/fix-build-default-attributes-…](https://github.com/rails/rails/commit/8c86203c39186761059b78672b57177acf31ee60)
-  - [Fix the return type annotation of SchemaContext#build_default_attributes](https://github.com/rails/rails/commit/1b4fab39a2945ca5ddfa3b04226392dc05dcfca4)
-  - [Merge pull request #60036 from 55728/fix-layouts-guide-unprocessable-…](https://github.com/rails/rails/commit/5888defcb36251e55e944c27476556a40a17e258)
