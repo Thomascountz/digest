@@ -1,10 +1,23 @@
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><title>Ruby Digest</title></head>
 <body>
-<h1>Ruby Digest - 2026-12-07</h1>
+<h1>Ruby Digest - 2026-12-08</h1>
 <ul>
   <li><a href="https://github.com/rails/rails/commits/main">Recent Commits to rails:main</a>
     <ul>
+      <li><a href="https://github.com/rails/rails/commit/5a40ffd10342d1f01682c46600594f42f0ca81bb">Merge pull request #60238 from ken3ypa/fix/arel-lock-non-retryable</a></li>
+      <li><a href="https://github.com/rails/rails/commit/76928d308928a99d02d3a495f325d5b7e689d33c">Mark collector as non-retryable when visiting Arel::Nodes::Lock</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5d7ab8cd43392bad8a89973e0082fb5d285b4d32">Merge pull request #59180 from yahonda/deprecate-schema-qualified-ext…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/d1ef21959a7a7aef98c50bfdfc142f5bd88c781f">Deprecate schema-qualified extension names in favor of `schema:`</a></li>
+      <li><a href="https://github.com/rails/rails/commit/a3c233272eaf741d477888b087f30a861b1e8b91">Merge pull request #60222 from rails/fxn/bool</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5c006ec02546fe0be2285ed141d565bb4415f96d">Merge pull request #60223 from kamipo/fix-in-batches-offset</a></li>
+      <li><a href="https://github.com/rails/rails/commit/8421271a501f1490ca5ebdd67e833a1ba38fe18e">Fix `in_batches` on a relation with an offset</a></li>
+      <li><a href="https://github.com/rails/rails/commit/8acb8d5cdc203e731977679a16ae923ab3874e6b">Merge pull request #60216 from yorzi/fix/aj-nested-deserialization-er…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/fbb526ad381641bd9d2afd42deb2e9db176ee361">Annotate more predicates in AS</a></li>
+      <li><a href="https://github.com/rails/rails/commit/0df740ad95a0191e33975f71255f86e140f32fee">Merge pull request #60218 from kehra/fix-mysql-remove-timestamps-algo…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/9b7e5f7a558fb241b8d0fe520301dcca1500bf09">Honor MySQL algorithm and lock in remove_timestamps</a></li>
+      <li><a href="https://github.com/rails/rails/commit/4871d0abe0b004edf26a0235d9360b94de5b565e">Preserve nested Active Job deserialization errors</a></li>
+      <li><a href="https://github.com/rails/rails/commit/ab3fa78e9313e234724ea20a28ae7451e15dd9cc">Merge pull request #60177 from ken3ypa/fix/in-batches-loaded-relation…</a></li>
       <li><a href="https://github.com/rails/rails/commit/3ea93558edc57b52e03de3775286ebb17b6f9eb0">Merge pull request #60062 from singye3/fix-per-form-csrf-token-relati…</a></li>
       <li><a href="https://github.com/rails/rails/commit/63e4b686f3720d80a04db9ec0a1ad1e2025a7c28">Merge pull request #60164 from yorzi/fix/info-controller-routes-search</a></li>
       <li><a href="https://github.com/rails/rails/commit/110f1c80a980de9415b39edb85ec027f3fef2bff">Fix per-form CSRF tokens for forms with a relative action</a></li>
@@ -12,25 +25,16 @@
       <li><a href="https://github.com/rails/rails/commit/442cd549ef89f6362877e5087a6f73967bc3e0a8">Merge pull request #56295 from bogdan/main</a></li>
       <li><a href="https://github.com/rails/rails/commit/ccb58cee809fc8a4571405127b8f06e2f61b606b">Preserve strict_loading association cache in `becomes`</a></li>
       <li><a href="https://github.com/rails/rails/commit/7cd7f9f905e8cacca85f48db02540555c67b2144">Merge pull request #60173 from yorzi/fix/test-unit-reporter-relative-…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/2c43d1dd3ca48a135d589cf3d48745f5588819a1">Merge pull request #60200 from rails-bot/fix-error-context-marshal</a></li>
-      <li><a href="https://github.com/rails/rails/commit/47e2f2126461cd44a9ffe3d77ef3219e4b02005c">Build test rerun paths from literal directory prefixes</a></li>
-      <li><a href="https://github.com/rails/rails/commit/b0a337ea0d30c776255ab2f3c2d4ab29b556f258">Don't break marshalling errors from jobs with unserializable arguments</a></li>
-      <li><a href="https://github.com/rails/rails/commit/4d11dca8bee02e912a31b0b18dd44d99ba374de0">Merge pull request #60175 from yorzi/fix/generators-config-initialize…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/daa4b40e6ae212a6a041d065f80f8345e1dd215d">Merge pull request #60138 from Shopify/job-executor-fix</a></li>
-      <li><a href="https://github.com/rails/rails/commit/d50ca1313a90df90a1fdc1f84999bc1bd4ad77d9">Merge pull request #60198 from wtn/compare</a></li>
-      <li><a href="https://github.com/rails/rails/commit/fabc0c1a8ce13c654da05a1cf216cb6cee7fcc77">Stop skipping render calls with unknown options in the `:ruby` render…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/49407c2cb8cbb5abe2fa36848fcdeb1b46f6b5fe">Clarify how SQLite handles named row-lock strengths [ci skip] (#60123)</a></li>
-      <li><a href="https://github.com/rails/rails/commit/cb2a748c2b46573a7fd2c04284b3bdffc18b6ed1">Merge pull request #60193 from yorzi/fix/ar-pg-unique-constraint-for-…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/28309bc91901cd7d307a1cb548dbccc36457c20b">Remove the requested PostgreSQL unique constraint when given `using_i…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e8c44cb22cd9ceddb67cf9bcfe83c5b90d1b7498">Delegate fixed_length_secure_compare to OpenSSL</a></li>
-      <li><a href="https://github.com/rails/rails/commit/66057cce35d947954d0c6dd24cc55584c5053334">[RF-DOCS] Rewrite and restructure the Action Cable Overview guide (#5…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/529169bcd4c6d30d075ee4a66a80ce64cc921c65">[RF DOCS] Update Autoloading and Reloading Rails Guide (#58861)</a></li>
     </ul>
   </li>
   <li><a href="https://discuss.rubyonrails.org/latest">Ruby on Rails Discussions - Latest topics</a>
     <ul>
       <li><a href="https://discuss.rubyonrails.org/t/what-makes-a-ruby-on-rails-website-feel-fast-and-user-friendly/92079">What Makes a Ruby on Rails Website Feel Fast and User-Friendly?</a></li>
-      <li><a href="https://discuss.rubyonrails.org/t/proposal-name-the-table-alias-of-an-association-join-joins-manager-as-boss/92074">[Proposal] Name the table alias of an association join: joins(manager: { _as: :boss })</a></li>
+    </ul>
+  </li>
+  <li><a href="https://www.ruby-lang.org/en/feeds/news.rss">Ruby News</a>
+    <ul>
+      <li><a href="https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/">Ruby 4.1.0-preview2 Released</a></li>
     </ul>
   </li>
 </ul>
