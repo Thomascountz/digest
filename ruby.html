@@ -1,30 +1,40 @@
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><title>Ruby Digest</title></head>
 <body>
-<h1>Ruby Digest - 2026-12-19</h1>
+<h1>Ruby Digest - 2026-12-20</h1>
 <ul>
+  <li><a href="https://railsatscale.com/">Rails at Scale</a>
+    <ul>
+      <li><a href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">Ruby 4.1 Is the Most Memory Efficient Version of Ruby</a></li>
+    </ul>
+  </li>
   <li><a href="https://github.com/rails/rails/commits/main">Recent Commits to rails:main</a>
     <ul>
-      <li><a href="https://github.com/rails/rails/commit/de30444438594b84bf991c9b6240509a43cd9bf1">Merge pull request #58074 from irvanmhndra/fix-tuple-where-through-join</a></li>
-      <li><a href="https://github.com/rails/rails/commit/8a27a8dacf7984c44f68b5f06f456ebc45df89a2">Fix tuple `where` conditions on a joined table</a></li>
-      <li><a href="https://github.com/rails/rails/commit/8a0e2b810126dbecdacd62d6434a95c77c4002eb">Merge pull request #58664 from ToxaSenior/reset-autosave-guard-on-dup</a></li>
-      <li><a href="https://github.com/rails/rails/commit/6f1d69ce728b068305ceddc3c4fbc709c2e70e86">Reset the autosave callbacks guard on a duplicated record</a></li>
-      <li><a href="https://github.com/rails/rails/commit/b8a7f7128d3aa4403ef4595f0ebf4dc2db289e42">Merge pull request #58839 from quentindemetz/qdm/preparable_sql_literal</a></li>
-      <li><a href="https://github.com/rails/rails/commit/65eb326a3e363fb39b7f5ac5c0fb9f4ebf547ed7">Make `Arel.star` preparable</a></li>
-      <li><a href="https://github.com/rails/rails/commit/935a7de3fb9983ec7fc52d54b4a161d30b53cebd">Make the literals of emulated `distinct_on` preparable</a></li>
-      <li><a href="https://github.com/rails/rails/commit/f4bf31bb4ca4e50b271a9a4c8a3924e937a49c02">Allow SQL literal aliases to be preparable</a></li>
-      <li><a href="https://github.com/rails/rails/commit/512fe05f37ad92f02327204668d30f37e4474749">Merge pull request #58841 from Saidbek/fix-normalized-nil-where</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e9e45293b08c77503cde0d5f640cd460c13e6deb">Apply the normalizer to `nil` in an array condition</a></li>
-      <li><a href="https://github.com/rails/rails/commit/4316275a60353e815003d54d007fb27630d8b6aa">Query normalized nil values when apply_to_nil is set</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e2123ef5d684c70f315688b3634c5d1ef99f3b82">Merge pull request #59632 from 13-Sonal/fix-normalized-value-serializ…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e840cde5facbc62888fcbb10dfcdb69f11e2347e">Merge pull request #59301 from bruno-costanzo/fix-enum-label-alias-co…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e879025691b01ab5e2c16ef708c975b5aa92140b">Skip `StatementCache::Substitute` in `QueryAttribute#serializable?`</a></li>
-      <li><a href="https://github.com/rails/rails/commit/31418f64cfeea9822c5faefea421068bb5d8246c">Normalize values before checking serializability in normalizes</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e7063f0f8729aeb14b2dc10d03f2601d35e90e08">Merge pull request #59743 from kehra/fix-optimistic-locking-update-re…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/a0192e18f0a81509c0b5df6b1ccef43da7849413">Share the `UPDATE ... RETURNING` path with optimistic locking</a></li>
-      <li><a href="https://github.com/rails/rails/commit/4e93182bd68fe0a81ea9ea6180f85ba1895f827e">Refresh generated columns after update with optimistic locking</a></li>
-      <li><a href="https://github.com/rails/rails/commit/8fb129eff0a09c815d56c0a5cf2077591527ae47">Merge pull request #59968 from jessewaites/inspect-enum-invalid-value</a></li>
-      <li><a href="https://github.com/rails/rails/commit/1b299d2fa21af38752a8cc8dfebbb45f12a08b0c">Inspect the invalid value in the enum `ArgumentError` message</a></li>
+      <li><a href="https://github.com/rails/rails/commit/7246f81a9513af705fca5f137f546f28946db1d1">Merge pull request #60768 from kamipo/fix-belongs-to-replace-stale-in…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/7396e208afafa2ed4cdf9603156c50ee882dbd39">Clear the previous `has_one` inverse when `belongs_to` is changed</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5bae35b07be17e8df87feee28505153535cee12a">Merge pull request #60767 from kamipo/has-one-through-new-record-target</a></li>
+      <li><a href="https://github.com/rails/rails/commit/2f196937c5ae704fb1cf2552e0aab063f1a5a5d4">Read `has_one :through` target of a new record from memory</a></li>
+      <li><a href="https://github.com/rails/rails/commit/e01a5af03ecf689c6ed21f457696c84adac0759d">Merge pull request #60710 from yahonda/dbconsole-mariadb-first</a></li>
+      <li><a href="https://github.com/rails/rails/commit/478d3f52a34c3f0510cff79def5f4cd7cec9c391">Look for `mariadb` before `mysql` in `bin/rails dbconsole`</a></li>
+      <li><a href="https://github.com/rails/rails/commit/36dd20a8e99aadae1ed7392a278f72d57f5c7b40">Merge pull request #60753 from yahonda/fix-migration-test-clear-state…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/544db9a9ab241d7030968f78479e391d75b7420b">Merge pull request #48640 from wata727/raise_an_exception_on_has_one_…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/71554c85b573e25bc7bda41f0a0954ff852d5787">Raise an exception on `has_one` failed to autosave</a></li>
+      <li><a href="https://github.com/rails/rails/commit/437f7c39a6f77fe74d1ea4c9373adc44647fbc3f">Merge pull request #48647 from abaldwin88/fix_has_many_inversing_dup_…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/dd0e19878a0b47ad5202752650562645a25ddbcc">Merge pull request #60766 from kamipo/fix-serialized-type-equality</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5e33310912cedef9636c9620ea4bd0af42327c5c">Fix `has_many_inversing` records sharing another new parent</a></li>
+      <li><a href="https://github.com/rails/rails/commit/65c04ec1c7fbdf158e52974bb501a8cc59a7dc80">Compare serialized types by their subtype and coder</a></li>
+      <li><a href="https://github.com/rails/rails/commit/4f1f69bae7811a3cc75972f932f3977e639895b7">Merge pull request #60757 from kamipo/fix-becomes-attribute-types</a></li>
+      <li><a href="https://github.com/rails/rails/commit/f73a6c84871d2d192e418d2251e59c492b2bebd3">Read and write attributes with the new class's types in `becomes`</a></li>
+      <li><a href="https://github.com/rails/rails/commit/86fff50a723a5884dd94a445885deae7ea25e938">Merge pull request #60754 from kamipo/where-associated-block</a></li>
+      <li><a href="https://github.com/rails/rails/commit/39fec50d5c4b52f09863b1eb8905e720d1c570d3">Merge pull request #60758 from kha-wogi/fix-normalized-open-ended-ranges</a></li>
+      <li><a href="https://github.com/rails/rails/commit/b68a38f6e6bcc5b2c229d8cad4dd3490b55b21aa">Skip normalization for missing range bounds</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5b9b7c2586ceab4a45a42d5a41706025004c1064">Merge pull request #60755 from kamipo/fix-52081-through-scope-joins</a></li>
+      <li><a href="https://github.com/rails/rails/commit/55949f3421aca85c93dc02f0c557fc9eab525d76">Keep the joins of a middle scope whose where references them</a></li>
+    </ul>
+  </li>
+  <li><a href="https://blog.peterzhu.ca/">Peter Zhu</a>
+    <ul>
+      <li><a href="https://blog.peterzhu.ca/ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">Ruby 4.1 Is the Most Memory Efficient Version of Ruby</a></li>
     </ul>
   </li>
 </ul>
