@@ -1,35 +1,40 @@
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><title>Ruby Digest</title></head>
 <body>
-<h1>Ruby Digest - 2026-12-21</h1>
+<h1>Ruby Digest - 2026-12-22</h1>
 <ul>
   <li><a href="https://github.com/rails/rails/commits/main">Recent Commits to rails:main</a>
     <ul>
-      <li><a href="https://github.com/rails/rails/commit/53dff17f75303299a59be7a974c363e0cd00c530">Merge pull request #60802 from byroot/cache-increment-multi</a></li>
-      <li><a href="https://github.com/rails/rails/commit/b3d3845da225053da437ff2816279e1124314091">Simplify local cache guards in LocalCache</a></li>
-      <li><a href="https://github.com/rails/rails/commit/ccfa4f5d539b3f4323d712d0ed8236672b09d43e">Add Cache::Store#increment_multi and #decrement_multi</a></li>
-      <li><a href="https://github.com/rails/rails/commit/e6a96c726dd39ad702c499f46a39dea49144872a">Merge pull request #60803 from rails/fxn/annotate-initialize-2</a></li>
-      <li><a href="https://github.com/rails/rails/commit/6eb2f5057f34d12f9099dffff775367adeaccd9f">Annotate a batch of initialize methods</a></li>
-      <li><a href="https://github.com/rails/rails/commit/7fefa9d0c6309b4a113c9f9d22a2737f132dda48">Merge pull request #60800 from rails/where-missing-no-eager-load</a></li>
-      <li><a href="https://github.com/rails/rails/commit/2c77c916292a2b2f17cd79e1564ce784d7260a42">Don't eager load includes to resolve a joined table's model</a></li>
-      <li><a href="https://github.com/rails/rails/commit/48ee3e8dc44d4d274cee94c5f1931f4796b1d824">Merge pull request #60775 from yahonda/ci-synchronous-commit-off</a></li>
-      <li><a href="https://github.com/rails/rails/commit/3a8b3cc97bb7af03585f4799ab26519e0fbcbbe3">Merge pull request #60796 from thomasklemm/thomasklemm/where-clause-r…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/d2b59c227ee8e38d3ec78864a10f930fe4193bdf">Move the `references_other_tables?` guard into `partition_by_table`</a></li>
-      <li><a href="https://github.com/rails/rails/commit/49bd7627757c2f8dd4bbcfa1f302e94ef3b623a3">Merge pull request #60792 from yahonda/zjit-skip-enable-when-jit-enabled</a></li>
-      <li><a href="https://github.com/rails/rails/commit/6b3aa8fd468ebe47753d5a30bfc0f1b01df29a46">Don't enable a JIT when one is already enabled at boot</a></li>
-      <li><a href="https://github.com/rails/rails/commit/5fc380a3dc343b61b36473f0313b67e9bce8f2ca">Avoid allocating partitioned WhereClauses when no other tables are re…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/4f118f79db9dd935c3bb722abc7a4356b4591e85">Merge pull request #60783 from DaniG2k/pr/notifications-fastpath</a></li>
-      <li><a href="https://github.com/rails/rails/commit/34c32c21f75251dba356bb0d09c14f85a13e362f">Merge pull request #60781 from wintan1418/fix-form-helpers-guide-outputs</a></li>
-      <li><a href="https://github.com/rails/rails/commit/7f75b4546268a841c794abcbcc56ec38d0f9bfaf">Merge pull request #60780 from wintan1418/fix-send-file-streaming-guide</a></li>
-      <li><a href="https://github.com/rails/rails/commit/31795a1198af3bac7a118c6476de5da959b7a0bd">Merge pull request #60779 from wintan1418/fix-errors-first-details-guide</a></li>
-      <li><a href="https://github.com/rails/rails/commit/28a7a2ade6dc9b41cadcb0378f9e2b66e52d4660">Merge pull request #60539 from excid3/fix-encrypted-null-dirty</a></li>
-      <li><a href="https://github.com/rails/rails/commit/edfa120c32dc3625cf3710a6c92c41258ffd3c6f">Merge pull request #60708 from sampokuokkanen/twz-strftime-zone-sub</a></li>
-      <li><a href="https://github.com/rails/rails/commit/fc97e3960f1f1edcf192a4334922f6cb0f8b19ab">Limit encrypted NULL dirty tracking to serialized attributes</a></li>
+      <li><a href="https://github.com/rails/rails/commit/091ae141107f294dd7dcf6d4816681beac69c038">Merge pull request #60856 from rails/fxn/annotate-initialize-4</a></li>
+      <li><a href="https://github.com/rails/rails/commit/61dc3c5e62b17e5a39cdaf8b07682a48e5235cb0">Annotate a batch of initialize methods</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5907beacebc6510b78afb9e8f894e72950fbdf94">Merge pull request #60851 from yorzi/fix/ar-find-each-eager-load-has-one</a></li>
+      <li><a href="https://github.com/rails/rails/commit/c766e47f2e78ba8aac0dc2abc887eae75acf1b20">Visit every record in batches when eager loading matches several rows</a></li>
+      <li><a href="https://github.com/rails/rails/commit/e83516d0b1378f4c3dab39bc9ef173344f2a3186">Merge pull request #60829 from yorzi/fix/aj-deferred-enqueue-locale</a></li>
+      <li><a href="https://github.com/rails/rails/commit/40a55097585fdf594989cda82651e22eae882e51">Merge pull request #60850 from yahonda/shorten-pull-request-template</a></li>
+      <li><a href="https://github.com/rails/rails/commit/40b3bdb4ae93ddffb80b4dafe85aeda301876611">Merge pull request #60798 from kamipo/limits_per_record</a></li>
+      <li><a href="https://github.com/rails/rails/commit/f05ea84e7dc9ca43895d25394a6a7ba4ab42ef56">Remove the checklist from the pull request template [ci skip]</a></li>
+      <li><a href="https://github.com/rails/rails/commit/86448c6e229ec2977891a8dd5791d033a5a7f2fa">Apply an association scope's `limit`/`offset` per record in `preload`</a></li>
+      <li><a href="https://github.com/rails/rails/commit/c1b779982c1dc69dd24bfa166ba48a7e398fa18a">Apply an association scope's `limit`/`offset` per record in `eager_load`</a></li>
+      <li><a href="https://github.com/rails/rails/commit/45d827171221e879bbadffe418a710bf7398a6b1">Merge pull request #60843 from kamipo/test-where-association-name-joi…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/ccb4479c412e82ab0f21412198bdf9f245ceefeb">Merge pull request #60817 from Bindles/fix-delete-all-cache-on-aborte…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/306de573d41e028d9bfaf06007d1fa7b1c2feecb">Test `where` with an association named the same as its join table</a></li>
+      <li><a href="https://github.com/rails/rails/commit/c28c6c662653b11e0075de6d5735b731341a1349">Reset dependent associations on rollback instead of after deleting</a></li>
+      <li><a href="https://github.com/rails/rails/commit/0c34a4bf3e459a087834ed75c8c1565757207528">Merge pull request #60833 from yorzi/fix/ar-where-missing-nested-join…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/5d3114b9e9a5db6b726f3097ea93b9cf0c490a23">Merge pull request #60836 from yorzi/fix/action-cable-repeated-stream…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/2b56dc705e49df99a679856efa4fc668ca7d9fd8">Merge pull request #60838 from shouichi/job-generator-record-not-found</a></li>
+      <li><a href="https://github.com/rails/rails/commit/25df7e0825dfb9446877a6986113c10666f5e345">Merge pull request #60814 from Bindles/report-failsafe-exceptions-app…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/897e0e1c6dd57aebb49a516430a67555d2b985bd">Merge pull request #60799 from thomasklemm/thomasklemm/pg-statement-p…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/d484f45ac0093dfea4c31436a3a622dcd986bff8">Suggest discarding only missing records in the job generator template</a></li>
     </ul>
   </li>
   <li><a href="https://discuss.rubyonrails.org/latest">Ruby on Rails Discussions - Latest topics</a>
     <ul>
       <li><a href="https://discuss.rubyonrails.org/t/beginner-active-storage-variants-for-product-photos-without-slow-first-load/92154">Beginner: Active Storage variants for product photos without slow first load?</a></li>
+    </ul>
+  </li>
+  <li><a href="https://blog.rubygems.org/">RubyGems Blog</a>
+    <ul>
+      <li><a href="https://blog.rubygems.org/2026/12/22/4.1.3-released.html">4.1.3 Released</a></li>
     </ul>
   </li>
 </ul>
