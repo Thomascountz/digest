@@ -1,58 +1,40 @@
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><title>Ruby Digest</title></head>
 <body>
-<h1>Ruby Digest - 2026-12-26</h1>
+<h1>Ruby Digest - 2026-12-27</h1>
 <ul>
   <li><a href="https://byroot.github.io/">byroot’s blog</a>
     <ul>
-      <li><a href="https://byroot.github.io/ruby/performance/2026/12/25/shrinking-memory-constant-paths.html">Shrinking Ruby Memory Part 1: Constant Paths</a></li>
-    </ul>
-  </li>
-  <li><a href="https://world.hey.com/this.week.in.rails">This Week in Rails</a>
-    <ul>
-      <li><a href="https://world.hey.com/this.week.in.rails/merry-ruby-christmas-72ed2190">Merry Ruby Christmas</a></li>
-    </ul>
-  </li>
-  <li><a href="https://news.ycombinator.com/newest">Hacker News - Newest: &quot;&quot;Ruby&quot; &quot;Rails&quot;&quot;</a>
-    <ul>
-      <li><a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">I Built a Ruby Compiler</a></li>
-      <li><a href="https://codewithrails.com/blog/ruby-4-1-whats-new/">What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4</a></li>
-      <li><a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">Ruby 4.1.0 Released</a></li>
-      <li><a href="https://nithinbekal.com/posts/ruby-4-1/">What's New in Ruby 4.1</a></li>
+      <li><a href="https://byroot.github.io/ruby/performance/2026/12/26/shrinking-memory-iseq-constant-body.html">Shrinking Ruby Memory Part 2: ISeqs</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/rails/rails/commits/main">Recent Commits to rails:main</a>
     <ul>
-      <li><a href="https://github.com/rails/rails/commit/532d3db085d97608163c0932f0c190d2aea41719">Merge pull request #61055 from kamipo/limits-per-record-through-one-r…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/7182cf67659afb5aeb55deae7435f38d1e81f9ab">Fix `preload` to read past a record in between for a `limits_per_reco…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/3a4fc24cdeabcbd74dee790749a59f237d784b9d">Merge pull request #61053 from kamipo/has_one_limits_per_record</a></li>
-      <li><a href="https://github.com/rails/rails/commit/9e2804aef5d37c076e443abebfe864f0265274e3">Merge pull request #61054 from kamipo/association-callbacks-on-ractors</a></li>
-      <li><a href="https://github.com/rails/rails/commit/ab0ef883fab955c9760c83b44cf116b57283c671">Merge pull request #60877 from Bindles/fix-52745-through-association</a></li>
-      <li><a href="https://github.com/rails/rails/commit/0d693da28016a30b7cb9e431ddd6c084942ebeed">Preload source records of a new `has_many :through` owner</a></li>
-      <li><a href="https://github.com/rails/rails/commit/66a63fcd98ad40a1925daafe131e1c0a21cd7522">Compute the in-memory `has_many :through` target on each read</a></li>
-      <li><a href="https://github.com/rails/rails/commit/7044c2890965fe1d2d2595572a5fabdb26990c08">Include in-memory records in has_many through on new owners</a></li>
-      <li><a href="https://github.com/rails/rails/commit/1605dc0cd570da4076cf6e6e6f1082401fe3c70e">Save associated records on non-main Ractors</a></li>
-      <li><a href="https://github.com/rails/rails/commit/14df83ce7560d85379a129a37acb6b07e3f78cfb">Merge pull request #61052 from kamipo/recompile-callback-sequences-on…</a></li>
-      <li><a href="https://github.com/rails/rails/commit/c4da1759c943b644687a37fdca55c55aba068ca3">Allow a `has_one` to apply its scope's `limit` per record</a></li>
-      <li><a href="https://github.com/rails/rails/commit/cfc87f98d7981aac0884e91b9d1619a366552f51">Merge pull request #61050 from kamipo/limits_per_record_docs</a></li>
-      <li><a href="https://github.com/rails/rails/commit/70d94f9bb013c9c735052b822e03146b7862f5fc">Recompile the callback sequences when freezing a `CallbackChain`</a></li>
-      <li><a href="https://github.com/rails/rails/commit/b3da048db07ff113b0084fd86496df996bc83cf0">Merge pull request #61049 from kamipo/associations-on-ractors</a></li>
-      <li><a href="https://github.com/rails/rails/commit/ecea23bd62a0cfe380acba905d32515e9d01ebff">Trim the `limits_per_record` documentation to what a reader can act on</a></li>
-      <li><a href="https://github.com/rails/rails/commit/a0c5261553ff4805be23d30b737b2306e4ae2b6e">Merge pull request #60242 from tbsvttr/fix-ignore-case-stale-original</a></li>
-      <li><a href="https://github.com/rails/rails/commit/88220bcb93f47db3a58980d939f33a52b61db6e8">Fix loading associations on non-main Ractors</a></li>
-      <li><a href="https://github.com/rails/rails/commit/af0dd58a8512e12f48471d795e661cb233bcf658">Keep the original case of normalized `ignore_case: true` attributes</a></li>
-      <li><a href="https://github.com/rails/rails/commit/9b86ebc4f5c4e39d50233c1f4be4659928230da1">Don't return a stale original for `encrypts ignore_case: true`</a></li>
-      <li><a href="https://github.com/rails/rails/commit/0fed51c371413b000043a95124ee5126af64d842">Merge pull request #61048 from kamipo/define-attribute-methods-on-rac…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/c77b079c0b7480fa662e6afbffa124ed39c0730e">Merge pull request #61092 from yahonda/skip-ractor-tests-ruby-4-1</a></li>
+      <li><a href="https://github.com/rails/rails/commit/2e34f2b7ac834abdb9f6b3870b48a693faefc1ef">Merge pull request #61079 from femto/schema-dumper-frozen-version</a></li>
+      <li><a href="https://github.com/rails/rails/commit/6a27824c318c7bc478d401eb53d7d650abc0f527">Skip two Ractor tests that fail on Ruby 4.1</a></li>
+      <li><a href="https://github.com/rails/rails/commit/e38fbd972ccc09f7df9a2cdabce8a0002f95a0db">Merge pull request #61078 from yahonda/use-bcrypt-from-github</a></li>
+      <li><a href="https://github.com/rails/rails/commit/9f535c8cbea69440780e774bfac1b833d3f9bcf7">Merge pull request #60956 from kamipo/store-accessor-serialized-hash</a></li>
+      <li><a href="https://github.com/rails/rails/commit/60832afab69957fc72bb28ce66b46093da75f959">Keep a serialized Hash as it is in a `store_accessor`</a></li>
+      <li><a href="https://github.com/rails/rails/commit/67a54565a978eae62acef3aef2805a91393201b1">Convert a nested indifferent Hash too when dumping a YAML column</a></li>
+      <li><a href="https://github.com/rails/rails/commit/664759099d0d12b60062927708bfde9c4a1f5a7e">Merge pull request #61082 from kamipo/limit_on_a_chain_link</a></li>
+      <li><a href="https://github.com/rails/rails/commit/e4cb33fb65dfe30bf2fb6cd95a8212f94df5031d">Merge pull request #61081 from rails-bot/deprecate-duplicate-streams</a></li>
+      <li><a href="https://github.com/rails/rails/commit/06f468eecff6d3cf05f0ae8a350d513641791325">Merge pull request #61080 from rails-bot/remove-dead-generator-hook-c…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/6691a0c878e83062227bce1e368c19a5f8024952">Let a link stop a chain at the records its `limit` picks</a></li>
+      <li><a href="https://github.com/rails/rails/commit/fca201e985650fd8916695b0c85eb65c6cbfba63">Merge pull request #60854 from namespaceMarcello/feat/devcontainer-bo…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/ac440aaab04f681e2e8027981e404e372ac84e24">Don't mutate the result of Integer#to_s in SchemaDumper#formatted_ver…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/a67c851164465faaa78423e41769c3ea6064f74c">Remove dead checks from generator hook lookup</a></li>
+      <li><a href="https://github.com/rails/rails/commit/73db52875274073f7d7ede4275c2dcdbf52b96a9">Use bcrypt from GitHub to run tests on Ruby master built with RUBY_DEBUG</a></li>
+      <li><a href="https://github.com/rails/rails/commit/ae2b7b9d31db2833648537b149ad41aeefc6089d">Merge pull request #61077 from yahonda/devcontainer-ruby-4-1-0</a></li>
+      <li><a href="https://github.com/rails/rails/commit/78500035e0f5a38e31c6790b3db3ede3c1ed5996">Merge pull request #61075 from yahonda/disable-gc-in-encryptable-reco…</a></li>
+      <li><a href="https://github.com/rails/rails/commit/9d4225efbd81526d76a389b1a9185dc1664f7454">Bump Ruby version to 4.1.0 in devcontainer</a></li>
+      <li><a href="https://github.com/rails/rails/commit/dd83901ddd8eeae34857a88065718f5b716fc16a">Deprecate streaming from the same broadcasting twice in a channel</a></li>
+      <li><a href="https://github.com/rails/rails/commit/578f1ea7e90d3506f6fdeb9b3991864e6e3bda56">Merge pull request #61072 from rails-bot/fix-mismatched-signatures</a></li>
     </ul>
   </li>
   <li><a href="https://discuss.rubyonrails.org/latest">Ruby on Rails Discussions - Latest topics</a>
     <ul>
       <li><a href="https://discuss.rubyonrails.org/t/streaming-llm-responses-over-action-cable-vs-actioncontroller-live-with-solid-queue-background-rag-indexing-in-rails-8/92188">Streaming LLM responses over Action Cable vs. ActionController::Live with Solid Queue background RAG indexing in Rails 8</a></li>
-    </ul>
-  </li>
-  <li><a href="https://www.ruby-lang.org/en/feeds/news.rss">Ruby News</a>
-    <ul>
-      <li><a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">Ruby 4.1.0 Released</a></li>
     </ul>
   </li>
 </ul>
